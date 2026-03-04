@@ -1,5 +1,5 @@
 {
-    "name": "programmer-zaman-now/belajar-php-mvc",
+    "name": "programmer-zaman-now/php-login-management",
     "description": "Belajar PHP MVC",
     "type": "project",
     "authors": [
@@ -12,7 +12,7 @@
         "php" : ">=8"
     },
     "require-dev": {
-        "phpunit/phpunit": "9.5.8"
+        "phpunit/phpunit": "12.5.3"
     },
     "autoload": {
         "psr-4": {
